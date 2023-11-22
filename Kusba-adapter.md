@@ -6,4 +6,7 @@
 
 The _**kusba_mount.stl**_ file will create an adapter plate for the _**Kusba Accelerator**_ module. On one side of the adapter plate, press in M3 nuts into the hex openings. The tolerances are tight and you might need to use a pair of vise-grips or a bench vise to press in the nuts.
 
-On the other side of the adapter, insert the M3x5 screws through the openings on the Kusba board and into the holes of the adapter. The Kusba board should flat to the adapter (component side facing away from the adapter) and should not not cover the 3rd hole. Tighten the M3 screws
+On the other side of the adapter, insert the M3x5 screws through the openings on the Kusba board and into the holes of the adapter. The Kusba board should flat to the adapter (component side facing away from the adapter) and should not not cover the 3rd hole. Tighten the M3 screws.
+
+Once you are ready to use the Kusba module, the Klipper software will need updating. Follow the instructions here: [https://github.com/xbst/KUSBA/blob/main/Docs/v2-Rampon-Firmware.md](https://github.com/xbst/KUSBA/blob/main/Docs/v2-Rampon-Firmware.md)
+
