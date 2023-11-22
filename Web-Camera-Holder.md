@@ -2,7 +2,7 @@ I found a couple of web camera holders available, however, those holders either 
 
 The _**V400-Camera-arm-v2.stl**_ file can be printed in PLA filament and can handle several types of web camera mountings.
 
-When selecting the _**Infill Pattern**_, use either triangle or gyroid.
+When selecting the _**Infill Pattern**_ in your slicer software, use either triangle or gyroid.
 
 To attach the support arm to the printer column, hook the stubby peg nearest the handle into the column space. Then snap the stubby peg at the end of the arc into the opposite space (other side of the column). The web camera arm should grip the column firmly.
 
