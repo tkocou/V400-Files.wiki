@@ -1,4 +1,4 @@
-### Consult holder-arm.jpg
+### Consult: holder-arm.jpg
 
 I found a couple of web camera holders available, however, those holders either required an exotic materiel or were clumsy.
 
