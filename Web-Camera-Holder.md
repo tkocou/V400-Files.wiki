@@ -1,3 +1,5 @@
+### Consult holder-arm.jpg
+
 I found a couple of web camera holders available, however, those holders either required an exotic materiel or were clumsy.
 
 The _**V400-Camera-arm-v2.stl**_ file can be printed in PLA filament and can handle several types of web camera mountings.
