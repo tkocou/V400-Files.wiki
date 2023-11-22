@@ -8,5 +8,12 @@ The _**kusba_mount.stl**_ file will create an adapter plate for the _**Kusba Acc
 
 On the other side of the adapter, insert the M3x5 screws through the openings on the Kusba board and into the holes of the adapter. The Kusba board should flat to the adapter (component side facing away from the adapter) and should not not cover the 3rd hole. Tighten the M3 screws.
 
-Once you are ready to use the Kusba module, the Klipper software will need updating. Follow the instructions here: [https://github.com/xbst/KUSBA/blob/main/Docs/v2-Rampon-Firmware.md](https://github.com/xbst/KUSBA/blob/main/Docs/v2-Rampon-Firmware.md)
+Once you are ready to use the Kusba module, the Klipper software will need updating. Follow the instructions here: [https://github.com/xbst/KUSBA/blob/main/Docs/v2-Rampon-Firmware.md](https://github.com/xbst/KUSBA/blob/main/Docs/v2-Rampon-Firmware.md).  
 
+Upload the adxlmcu.cfg via the Mainsail interface. Run _**ls /dev/serial/by-id/***_ and edit the adxlmcu.cfg in Mainsail
+
+And finally, mount the adapter board onto the hot-end of your V400. Rotate the assembly so the USB cable comes off of the hot-end at a 45 degree angle upwards and GENTLY route the USB cable toward to back of the printer (in between and away from the rods).
+
+Continue with these instructions [https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Measure-resonances-with-FLSUN-ADXL](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Measure-resonances-with-FLSUN-ADXL).
+
+Skip over the sections pertaining to the other accelerator options. 
