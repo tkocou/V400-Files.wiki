@@ -1,1 +1,1 @@
-First prepare the printer for this measurement. Follow the wiki page for Kusba
+First prepare the printer for this measurement. Follow the page in this wiki titled Kusba 
