@@ -1,4 +1,4 @@
-### Consult: Mounting_kusba.jpg
+### Consult: mounting_kusba.jpg
 
 First prepare the printer for this measurement. Follow the page in this wiki titled _**Kusba adapter**_.
 
@@ -8,10 +8,10 @@ I ran into a MCU error when running the resonance measurements. Per the referenc
 
 When getting ready for normal printing, do the "disconnect" in this order:
 
-1) Edit the printer.cfg file and edit out the [include adxlmcu.cfg] reference like this #[include adxlmcu.cfg]
+1) Edit the _**printer.cfg**_ file and edit out the _**[include adxlmcu.cfg]**_ reference like this _**#[include adxlmcu.cfg]**_
 
 2) If you changed the microsteps, change them back from 16 to 64 (all 3 axis)
 
-3) Save and Reboot
+3) _**Save and Reboot**_ the _**printer.cfg**_ file
 
 4) Unplug the Kusba board from the speeder-pad, remove the Kusba board from the hot-end and remount the fan shroud
