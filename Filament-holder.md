@@ -1,4 +1,4 @@
-### Consult: Filament_holder.jpg
+### Consult Image: Filament_holder.jpg
 
 ### Hardware needed: mini binder clip
 
