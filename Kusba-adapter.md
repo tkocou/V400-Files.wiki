@@ -2,7 +2,7 @@
 
 ### Hardware needed: 2 each M3x5 screws, 2 each M3 nuts for the screws
 
-### Consult Image: kusba.jpg
+### Consult Image: Code/kusba.jpg
 
 The _**kusba_mount.stl**_ file will create an adapter plate for the _**Kusba Accelerator**_ module. On one side of the adapter plate, press in M3 nuts into the hex openings. The tolerances are tight and you might need to use a pair of vise-grips or a bench vise to press in the nuts.
 
