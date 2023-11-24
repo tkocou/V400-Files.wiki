@@ -1,6 +1,6 @@
 ### Consult Image: Code/mounting_kusba.jpg
 
-First prepare the printer for this measurement. Follow the page in this wiki titled _**Kusba adapter**_.
+First prepare the printer for this measurement. Follow the page in this wiki titled [_**Kusba adapter**_](https://github.com/tkocou/V400-Files/wiki/Kusba-adapter).
 
 Then following this page [https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Measure-resonances-with-FLSUN-ADXL](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Measure-resonances-with-FLSUN-ADXL), when you get to the part about activating the macros, go to the speeder-pad and from the home screen; use the following buttons: Configurations -> Input Shaper -> Auto-Calibrate -> either Measure X or Measure Y
 
