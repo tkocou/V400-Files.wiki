@@ -1,4 +1,4 @@
-### Consult Image: mounting_kusba.jpg
+### Consult Image: Code/mounting_kusba.jpg
 
 First prepare the printer for this measurement. Follow the page in this wiki titled _**Kusba adapter**_.
 
