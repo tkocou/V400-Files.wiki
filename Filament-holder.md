@@ -15,3 +15,7 @@ Print the model (or multiples of the model).
 After removing the model(s) from the V400, use a butter knife and break the bridges by inserting the knife into the indents of the model.
 
 Insert one wire of the mini binder clip into the straight indent of the model. Try inserting a piece of 1.75 mm filament into the other indent. If the filament does not go in, cut the end of the filament to a 45 degree angle and try again. If the filament is still giving you problems, use a 1/16 in. (1.5 mm) drill bit and drill out the filament opening of the model. Doing this will remove a few hundreds of a millimeter of plastic without compromising the strength of the model.
+
+### Consult Image: Code/glue.jpg
+
+Once you have secured the clip to the filament holder, add 1 drop of thin super glue to the filament holder to secure the clip handle to the holder.
