@@ -21,7 +21,9 @@ Nozzle needed: Volcano style nozzle
 
 8. Once the _**hot-end and build plate**_ are both at room temperature, re-run the following calibrations:  _Z Offset, End Stop, Delta Calibration and Bed Leveling._
 
-If you happen to change the old nozzle with an identical nozzle, great. No further changes are needed. However, if you changed the old nozzle (Brass) for a different type of nozzle (Hardened Steel, diamond or ruby tipped, plated brass, etc.), you should also run the [Measuring Resonance](https://github.com/tkocou/V400-Files/wiki/Measuring-resonances-update) procedure and then the [Fine Tune Size Calibration](https://github.com/tkocou/V400-Files/wiki/Fine-Tune-Size-Calibration) procedure - **In that order!**
+If you happen to change the old nozzle with an identical nozzle, great. No further changes are needed. 
+
+However, if you changed the old nozzle (Brass) for a different type of nozzle (Hardened Steel, diamond or ruby tipped, plated brass, etc.), you should also run the [Measuring Resonance](https://github.com/tkocou/V400-Files/wiki/Measuring-resonances-update) procedure and then the [Fine Tune Size Calibration](https://github.com/tkocou/V400-Files/wiki/Fine-Tune-Size-Calibration) procedure - **In that order!**
 
 Why that order? The hot-end and print bed need to be at room temperature when running the resonance measurements. Where as the Fine Tune Size Calibration will be printing a calibration model. It takes many hours for the printer to cool down to room temperature.
 
