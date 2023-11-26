@@ -12,7 +12,9 @@ Once you are ready to use the Kusba module, the Klipper software will need updat
 
 Upload the adxlmcu.cfg via the Mainsail interface. Run _**ls /dev/serial/by-id/***_ and edit the adxlmcu.cfg in Mainsail
 
-And finally, mount the adapter board onto the hot-end of your V400. Rotate the assembly so the USB cable comes off of the hot-end at a 45 degree angle upwards and GENTLY route the USB cable toward to back of the printer (in between and away from the rods). **Hint:** **_the angled sides are at a 45 degree angle. Make one of those sides parallel to the hot-end base. The other angled side should be around a 90 degree vertical to the hot-end base_**.
+And finally, mount the adapter board onto the hot-end of your V400. Rotate the assembly so the USB cable comes off of the hot-end at a 45 degree angle upwards and GENTLY route the USB cable toward to back of the printer (in between and away from the rods). 
+
+**Hint:** **_the angled sides are at a 45 degree angle. Make one of those sides parallel to the hot-end base. The other angled side should be around a 90 degree vertical to the hot-end base_**.
 
 Continue with these instructions [https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Measure-resonances-with-FLSUN-ADXL](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Measure-resonances-with-FLSUN-ADXL).
 
