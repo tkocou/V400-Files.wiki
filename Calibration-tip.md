@@ -1,0 +1,30 @@
+### A confirmation about should the calibrations be with a room temperature print bed or with a heated print bed:
+
+
+Although I was careful to do the Z Offset, Delta calibration and bed mesh calibrations at room temperature, my first layer was always too thin. Then I came across information which stated that these calibrations should be done with the print bed at the normal temperature which you would be printing at. <[https://github.com/Eyreon/FLsun-V400](https://github.com/Eyreon/FLsun-V400)>. Up to you if you want to try this.
+
+_**If you choose to do the calibrations with a heated bed, be very careful not to hurt yourself.**_
+
+So I re-calibrated the above mentioned calibrations with a heated bed.The first layer came out good, not thin like before. Probably the thermal expansion of the print bed caused the printing surface to rise thereby causing a thin first layer.
+
+_**Some additional things to consider:**_
+
+If you use Cura as your slicer, edit the printer setting - _Preferences -> Printers -> Machine Settings -> Start G-code_. If the following MACRO is missing (**BED_MESH_PROFILE LOAD=default**), add it between the _G28_ and _G1 F3000 Z1_ lines.
+
+Close the windows.
+
+### Up to you if you want to try these following suggestions.
+
+Also, edit the _printer.cfg_ file and change the following **[Probe]** settings: 
+
+**Speed** - from the default of 10 to 5  << a slower probing speed helps with accuracy
+
+**Samples** - From the default of 3 to 5  << More samples helps average out slight differences
+
+In the **[bed mesh]** settings:
+
+**mesh_pps** - from the default of 4,4 to 0,0
+
+**round_probe_count** - from the default of 9 to  15  << again, more samples helps to average out the height measurements
+
+Then click **Save and Restart**.
