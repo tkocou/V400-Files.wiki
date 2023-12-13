@@ -28,3 +28,7 @@ In the **[bed mesh]** settings:
 **round_probe_count** - from the default of 9 to  15  << again, more samples helps to average out the height measurements
 
 Then click **Save and Restart**.
+
+### Concerning the rotational_distance calibration  [https://github.com/phnxdrgn536/FLSun-v400/wiki/E-Steps](https://github.com/phnxdrgn536/FLSun-v400/wiki/E-Steps)
+
+Instead of sending the listed **G1 E100 F100** command, use **G90 G1 E100 F100** instead. Adding the G90 insures that the extruder is using the absolute movement instead of the relative movement. The number of E-Steps with relative movement can vary. The absolute movement guarantees the same number of steps per rotation.
