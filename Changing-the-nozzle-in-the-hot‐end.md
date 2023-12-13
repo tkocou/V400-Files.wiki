@@ -19,7 +19,7 @@ Nozzle needed: Volcano style nozzle
 
 7. Set the hot-end to cool-down.
 
-8. Once the _**hot-end and build plate**_ are both at room temperature, re-run the following calibrations:  _Z Offset, End Stop, Delta Calibration and Bed Leveling._
+8. Once the _**hot-end and build plate**_ are both at room temperature, re-run the following calibrations:  _Z Offset, End Stop, Delta Calibration and Bed Leveling._  << UPDATE: Read the ****[Calibration Tips](https://github.com/tkocou/V400-Files/wiki/Calibration-tips)**** before doing the mentioned calibrations.
 
 If you happen to change the old nozzle with an identical nozzle, great. No further changes are needed. 
 
