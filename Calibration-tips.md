@@ -11,7 +11,7 @@ _**Some additional things to consider:**_
 
 If you use Cura as your slicer, edit the printer setting - _Preferences -> Printers -> Machine Settings -> Start G-code_. If the following MACRO is missing (**BED_MESH_PROFILE LOAD=default**), add it between the _G28_ and _G1 F3000 Z1_ lines.
 
-Close the windows.
+Close the extra Cura windows.
 
 ### Up to you if you want to try these following suggestions.
 
