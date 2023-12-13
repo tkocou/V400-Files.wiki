@@ -13,4 +13,4 @@ Once all the numbers are plugged into the spreadsheet, _**page 2**_ will create 
 
 Hint: If a measurement happens to come out exactly #.00 (like 9.00 as an example), add a 1 after the double zero (9.00 -> 9.001) when entering the number. After pasting the command into the console and BEFORE sending the command, use the arrow keys and backspace to remove the extra digit.
 
-And per the instructions from **phnxdrgn536**, re-run the bed mesh calibration with the print bed at room temperature.
+And per the instructions from **phnxdrgn536**, re-run the bed mesh calibration with the print bed at room temperature. << UPDATE: read the [Calibration Tips](https://github.com/tkocou/V400-Files/wiki/Calibration-tips) page of this wiki before doing the bed mesh calibration.
