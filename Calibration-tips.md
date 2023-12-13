@@ -32,3 +32,7 @@ Then click **Save and Restart**.
 ### Concerning the rotational_distance calibration  [https://github.com/phnxdrgn536/FLSun-v400/wiki/E-Steps](https://github.com/phnxdrgn536/FLSun-v400/wiki/E-Steps)
 
 Instead of sending the listed **G1 E100 F100** command, use **G90 G1 E100 F100** instead. Adding the G90 insures that the extruder is using the absolute movement instead of the relative movement. The number of E-Steps with relative movement can vary. The absolute movement guarantees the same number of steps per rotation.
+
+Second item to be aware of:
+
+The hot-end temperature influences the accuracy of this calibration. Heat the hot-end to the normal temperature which you print at. Example: I normally print PLA at 215 C. Using the built-in PLA setting (which defaults to 210 C) gives me a different measurement than when I use 215 C. 
