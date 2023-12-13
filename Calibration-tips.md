@@ -38,3 +38,7 @@ Second item to be aware of:
 The hot-end temperature influences the accuracy of this calibration. Heat the hot-end to the normal temperature which you print at. Example: I normally print PLA at 215 C. Using the built-in PLA setting (which defaults to 210 C) gives me a different measurement than when I use 215 C. 
 
 You may have to run this calibration a second or third time to "zero in" the correct rotational_distance number. _Unload_ and _Load_ new filament if necessary.
+
+### Temperature menu:
+
+The default temperature screen has both hot-end and build plate selected. You can select / deselect either item by tapping the appropriate icon. Thus you can deselect the build plate and only heat up the hot-end (or the other way around - build plate and not the hot-end).
