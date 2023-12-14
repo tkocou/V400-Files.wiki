@@ -37,7 +37,7 @@ Second item to be aware of:
 
 UPDATE:  More information has come to light. While the temperature of the filament has some influence on the rotational_distance calibration, the more important detail is the filament itself. If the filament is not fresh, you should dry the filament before using it for this calibration. Fresh filament would be preferable. A single colored or clear filament would be best. Fancy filaments are not consistent enough for best accuracy.
 
-You may have to run this calibration a second or third time to "zero in" the correct rotational_distance number. _Unload_ and _Load_ new filament if necessary.
+You may have to run this calibration a second or third time to "dial in" the correct rotational_distance number. _Unload_ and _Load_ new filament if necessary.
 
 ### Temperature menu:
 
