@@ -35,7 +35,7 @@ Instead of sending the listed **G1 E100 F100** command, use **G90 G1 E100 F100**
 
 Second item to be aware of:
 
-The hot-end temperature influences the accuracy of this calibration. Heat the hot-end to the normal temperature which you print at. Example: I normally print PLA at 215 C. Using the built-in PLA setting (which defaults to 210 C) gives me a different measurement than when I use 215 C. 
+UPDATE:  More information has come to light. While the temperature of the filament has some influence on the rotational_distance calibration, the more important detail is the filament itself. If the filament is not fresh, you should dry the filament before using it for this calibration. Alternately, fresh filament would be preferable. A single colored or clear filament would be best. Fancy filaments are not consistent enough for best accuracy.
 
 You may have to run this calibration a second or third time to "zero in" the correct rotational_distance number. _Unload_ and _Load_ new filament if necessary.
 
