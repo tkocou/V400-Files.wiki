@@ -10,13 +10,13 @@ Nozzle needed: Volcano style nozzle - High Flow type. Regular nozzles will devel
 
 2. Screw in the new nozzle by hand until the nozzle seats the internal heat break.
 
-3. Set the torque wrench to 2.5 nm breaking torque
+3. Set the torque wrench to 4.0 nm breaking torque
 
 4. Using the torque wrench, tighten the nozzle until the wrench 'clicks'
 
 5. Raise the hot-end temperature to somewhere around 280-300 C 
 
-6. Once the hot-end temperature stabilizes, re-tighten the nozzle to 2.5 nm (like step 4)
+6. Once the hot-end temperature stabilizes, re-tighten the nozzle to 4.0 nm (like step 4)
 
 7. Set the hot-end to cool-down.
 
