@@ -3,7 +3,8 @@ Tools Needed:
 
 A 1/4 inch torque wrench (suggestion - [https://www.amazon.com/gp/product/B0BH572S7Z](https://www.amazon.com/gp/product/B0BH572S7Z))
 
-Nozzle needed: Volcano style nozzle
+Nozzle needed: Volcano style nozzle - High Flow type. Regular nozzles will develop too much back pressure
+ and breach the seal between the nozzle and the heat break.
 
 1. With the hot-end at room temperature, remove the old nozzle.
 
