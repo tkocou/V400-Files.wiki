@@ -1,0 +1,1 @@
+In your slicer software, make sure the flow is set to 100% for all variations. Then slice the first_layer.stl model
