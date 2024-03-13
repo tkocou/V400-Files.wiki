@@ -6,4 +6,6 @@ Installation is very simple. Snap one of each onto the selected columns. Seat th
 
 Done! 
 
-What will this do for you? When making time-lapse videos, you get a uniform white background instead of a view of the sprawl of cables, speeder pad, etc. Nice thing is that you can remove the backdrop panel for V400 maintenance by simply sliding up the upper holders. Thus freeing the backdrop panel for removal.
+What will this do for you? When making time-lapse videos, you get a uniform white background instead of a view of the sprawl of cables, speeder pad, etc. 
+
+Nice thing is that you can remove the backdrop panel for V400 maintenance by simply sliding up the upper holders. Thus freeing the backdrop panel for removal.
