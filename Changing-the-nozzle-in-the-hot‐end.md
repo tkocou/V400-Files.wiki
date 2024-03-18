@@ -8,7 +8,7 @@ Nozzle needed: Volcano style nozzle - High Flow type. Regular nozzles will devel
 
 1. With the hot-end at room temperature, remove the old nozzle.
 
-2. Coat the thread with a thin layer of boron nitride paste. Keep the paste away from the 1.75 mm opening end of the nozzle. (suggestion - [Boron Nitride Paste](https://www.amazon.com/Slice-Engineering-Boron-Nitride-Paste/dp/B088CHBZQ4/)) Doing this will help with thermal conductivity and provide some lubrication as you torque the nozzle.
+2. Coat the threads with a thin layer of boron nitride paste. Keep the paste away from the 1.75 mm opening end of the nozzle. (suggestion - [Boron Nitride Paste](https://www.amazon.com/Slice-Engineering-Boron-Nitride-Paste/dp/B088CHBZQ4/)) Doing this will help with thermal conductivity and provide some lubrication as you torque the nozzle.
 
 2. Screw in the new nozzle by hand until the nozzle seats the internal heat break.
 
