@@ -1,7 +1,7 @@
 ### A confirmation about should the calibrations be with a room temperature print bed or with a heated print bed:
 
 
-Although I was careful to do the Z Offset, Delta calibration and bed mesh calibrations at room temperature, my first layer was always too thin. Then I came across information which stated that these calibrations should be done with the print bed at the normal temperature which you would be printing at. <[https://github.com/Eyreon/FLsun-V400](https://github.com/Eyreon/FLsun-V400)>. Up to you if you want to try this. UPDATE: The build plate can become flatter when raised to the printing temperature.
+Although I was careful to do the Z Offset, Delta calibration and bed mesh calibrations at room temperature, my first layer was always too thin. Then I came across information which stated that these calibrations should be done with the print bed at the normal temperature which you would be printing at. <[https://github.com/Eyreon/FLsun-V400](https://github.com/Eyreon/FLsun-V400)>. Up to you if you want to try this. UPDATE: The build plate can become flatter when raised to the printing temperature. [Height_Map-20C_vs_60C.png](https://github.com/tkocou/V400-Files/blob/main/Wiki%20Images/Height_Map-20C_vs_60C.png)
 
 _**If you choose to do the calibrations with a heated bed, be very careful not to hurt yourself.**_
 
