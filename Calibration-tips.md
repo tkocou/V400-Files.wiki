@@ -23,9 +23,9 @@ Also, edit the _printer.cfg_ file and change the following **[Probe]** settings:
 
 In the **[bed mesh]** settings:
 
-**mesh_pps** - from the default of 4,4 to 0,0
+**mesh_pps** - leave at the default of 4,4  << number of interpolated points between measured points
 
-**round_probe_count** - from the default of 9 to  15  << again, more samples helps to average out the height measurements
+**round_probe_count** - from the default of 9 to 15  << again, more samples helps to average out the height measurements
 
 Then click **Save and Restart**.
 
