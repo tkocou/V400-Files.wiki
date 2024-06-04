@@ -16,7 +16,7 @@ Procedure: Run the command before plugging in the Kusba board at the Speeder Pad
 
 ### Consult Image: Code/Wiki Images/mounting_kusba.jpg
 
-And finally, mount the adapter board onto the hot-end of your V400. Rotate the assembly so the USB cable comes off of the hot-end at a 45 degree angle upwards and GENTLY route the USB cable toward to back of the printer (in between and away from the rods). 
+And finally, mount the adapter board onto the hot-end of your V400. To accomplish this action, you will need to remove the fan shroud first. Using the same shroud mounting screw, rotate the assembly so the USB cable comes off of the hot-end at a 45 degree angle upwards and GENTLY route the USB cable toward to back of the printer (in between and away from the rods). 
 
 **Hint:** **_the angled sides are at a 45 degree angle. Make one of those sides parallel to the hot-end base. The other angled side should be around a 90 degree vertical to the hot-end base_**.
 
