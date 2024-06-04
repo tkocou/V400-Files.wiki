@@ -10,7 +10,9 @@ On the other side of the adapter, insert the M3x5 screws through the openings on
 
 Once you are ready to use the Kusba module, the Klipper software will need updating. Follow the instructions here: [https://github.com/xbst/KUSBA/blob/main/Docs/v2-Rampon-Firmware.md](https://github.com/xbst/KUSBA/blob/main/Docs/v2-Rampon-Firmware.md).  
 
-Upload the adxlmcu.cfg via the Mainsail interface. In a terminal window via SSH into the Speeder Pad, run _**ls /dev/serial/by-id/***_ and edit the adxlmcu.cfg in Mainsail
+Upload the adxlmcu.cfg via the Mainsail interface. In a terminal window via SSH into the Speeder Pad, run _**ls /dev/serial/by-id/***_ and edit the adxlmcu.cfg in Mainsail.
+
+Procedure: Run the command before plugging in the Kusba board at the Speeder Pad. Note what devices are showing. Plug in the Kusba board and re-run the command. Write down the "new" device which appears in the listing. In Mainsail -> Machine page, open the adxlmcu.cfg file and change the line after **[mcu adxl]** to read the new device which you wrote down earlier. Then save the adxlmcu.cfg file and exit.
 
 And finally, mount the adapter board onto the hot-end of your V400. Rotate the assembly so the USB cable comes off of the hot-end at a 45 degree angle upwards and GENTLY route the USB cable toward to back of the printer (in between and away from the rods). 
 
