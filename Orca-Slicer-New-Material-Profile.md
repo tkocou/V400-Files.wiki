@@ -8,7 +8,7 @@ Find a material profile similar to the type of filament you have. Edit the profi
 
 With the profile set so far, next part of the tweaking will involve some printing to determine the flow rate. The flow rate setting is important as other settings depend on this setting being correct. File -> New Project. Answer **No** or **Discard** to pop-up windows. Now select the new material profile. Select Prepare tab. Then **Calibration** menu -> **Flow rate** -> **Pass 1**. A model of 9 pieces will appear. These pieces represent +20 to -20 factors. The Process (global) may have some changes. Do not correct these changes. Slice the model and print it.
 
-Once the print job is complete, inspect each piece for smoothness and uniformity. The surface of pieces with too much extruded plastic will be rough. The surface of pieces with under-extruded plastic will have holes. Find the piece with smoothest surface and no holes. You might find 2 pieces which meet this criteria. If so, use the highest numbered piece and write down that number.
+Once the print job is complete, inspect each piece for smoothness and uniformity. The surface of pieces with too much extruded plastic will be rough. The surface of pieces with under-extruded plastic will have holes. Find the piece with smoothest surface and no holes. You might find 2 pieces which meet this criteria. If so, use the higher numbered piece and write down that number.
 
 The next item is to calculate the new Flow Ratio of the material profile. Use this formula:  old_flow_ratio_number * (100 plus piece number) / 100 to get the new flow ratio. _Example: 0.95 * (100 + 5) /100 -> 0.95 * (105) /  100 -> 0.95 * 1.05 = 0.9975_  Edit the material profile, update the flow ratio with the new calculated value and save the profile.
 
