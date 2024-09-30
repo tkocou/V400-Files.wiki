@@ -21,3 +21,5 @@ Calculate the new Flow Ratio of the material profile. Again, use this formula:  
 With the Flow Rate calibration finished, the best printing temperature is next.
 
 Again, File -> New Project. Answer **No** or **Discard** to pop-up windows. Choose the new material profile. Choose an appropriate Process profile. Edit the material Profile and select the tab Settings Overrides. Click and select these: "_Length, Retraction Speed, Wipe while retracting, Wipe distance_". Length will depend on the material. I suggest for PLA & PetG, Try 1.2 mm, For TPU, try 1 mm. Retraction speed is important. TPU does not like sudden changes whereas PLA and PetG are okay. For regular TPU, try 10 mm/s. For High Speed TPU, try 20 mm/s. For others, try 30 mm/s. Set the Wipe distance to 80% of the retraction distance.
+
+Next, **Calibration** menu -> **Temperature**. Select the type of filament. Then set the temperatures (Start temp & End temp). The **Start temp** should be the highest temperature of the filament temperature range (from the manufacturer). The **End temp** should be the lowest temperature of the filament temperature range.
