@@ -47,7 +47,7 @@ The default temperature screen has both hot-end and build plate selected. You ca
 
 The V400:
 
-In the Settings -> Calibration menu -> Bed mesh calibration, add a new profile for an intended bed temperature (like *80C* for PetG). Save it. Klipper will reload. Go to the Temperature Setting, deselect the extruder -  only the bed should be selected. Tap PetG button to heat the bed to 80C. Wait until the bed has stablized its temperature. Go to the bed mesh calibration and select the new 80C profile. Do the bed mesh calibration & don't forget to connect & attach the sensor. Save the calibration when it is finished.
+In the Settings -> Calibration menu -> Bed mesh calibration, add a new profile for an intended bed temperature (like *80C* for PetG). Save it. Klipper will reload. Go to the Temperature Setting, deselect the extruder -  only the bed should be selected. Tap PetG button to heat the bed to 80C. Wait until the bed has stablized its temperature. Go to the bed mesh calibration and select the new 80C profile. Do the bed mesh calibration and don't forget to connect & attach the sensor. Save the calibration when it is finished.
 
 Orca:
 
