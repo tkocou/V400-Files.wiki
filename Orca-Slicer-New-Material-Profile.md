@@ -32,4 +32,4 @@ Again, File -> New Project. Answer **No** or **Discard** to pop-up windows. Choo
 
 Once the printing is finished, inspect the model. You are looking for the part where the stringing is the least, if not gone. The number of ticks between the base and the target multiplied by 0.2 mm will give you the retraction length. Example: 6 ticks * 0.2 mm = 1.2 mm. **Edit the material profile, not the copy of the profile**. Adjust the retraction length in the **Settings Overrides** menu and save the profile.
 
-Now you are ready to print those desired models.
+Now you are ready to print those desired models. And repeat this procedure for each new filament!
