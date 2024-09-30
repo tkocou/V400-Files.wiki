@@ -6,4 +6,14 @@ In Orca slicer:
 
 Find a material profile similar to the type of filament you have. Edit the profile & adjust the min - max printing temperatures to match your new filament. Calculate the mid-point of that temperature range and adjust the First layer temperature and Other layers temperature. Write down the Flow Ratio setting. Save the profile.
 
-With the profile set so far, next part of the tweaking will involve some printing to determine the flow rate. The flow rate setting is important as other settings depend on this setting being correct. File -> New Project. Answer No or Discard to pop-up windows. Now select the new material profile. 
+With the profile set so far, next part of the tweaking will involve some printing to determine the flow rate. The flow rate setting is important as other settings depend on this setting being correct. File -> New Project. Answer No or Discard to pop-up windows. Now select the new material profile. Select Prepare tab. Then Calibration menu -> Flow rate -> Pass 1. A model of 9 pieces will appear. These pieces represent +20 to -20 factors. The Process (global) may have some changes. Do not correct these changes. Slice the model and print it.
+
+Once the print job is complete, inspect each piece for smoothness and uniformity. The surface of pieces with too much extruded plastic will be rough. The surface of pieces with under-extruded plastic will have holes. Find the piece with smoothest surface and no holes. You might find 2 pieces which meet this criteria. If so, use the highest numbered piece and write down that number.
+
+The next item is to calculate the new Flow Ratio of the material profile. Use this formula:  old_flow_ratio_number * (100 plus piece number) / 100 to get the new flow ratio. Example: 0.95 * (100 + 5) /100 -> 0.95 * (105) /  100 -> 0.95 * 1.05 = 0.9975  Edit the material profile, update the flow ratio with the new calculated value and save the profile.
+
+To fine tune the flow ratio: Same as before - File -> New Project. Answer No to save project but answer yes to transfer / save changes. Then Calibration menu -> Flow rate -> Pass 2. A model of 10 pieces will appear. These pieces represent 0 to -9 factors. Slice the model and print it.
+
+Once the print job is complete, inspect each piece for smoothness and uniformity. The surface of pieces with too much extruded plastic will be rough. The surface of pieces with under-extruded plastic will have holes. Find the piece with smoothest surface and no holes. In the case of two pieces, use the number of the piece with the lowest minus number. Example -2 and -3, use -3.
+
+Calculate the new Flow Ratio of the material profile. Again, use this formula:  old_flow_ratio_number * (100 plus piece number) / 100 to get the new flow ratio. Example: 0.9975 * (100 - 3) /100 -> 0.9975 * (97) /  100 -> 0.9975 * 0.97 = 0.967575  Edit the material profile, update the flow ratio with the new calculated value and save the profile. Orca will round the flow ratio number to 5 digits total (0.967575 will become 0.9676).
