@@ -9,7 +9,7 @@ So I re-calibrated the above mentioned calibrations with a heated bed.The first 
 
 _**Some additional things to consider:**_
 
-If you use Cura as your slicer, edit the printer setting - _Preferences -> Printers -> Machine Settings -> Start G-code_. If the following MACRO is missing (**BED_MESH_PROFILE LOAD=default**), add it between the _G28_ and _G1 F3000 Z1_ lines.
+If you use Cura as your slicer, edit the printer setting - _Preferences -> Printers -> Machine Settings -> Start G-code_. If the following MACRO is missing **BED_MESH_PROFILE LOAD=default**, add it between the _G28_ and _G1 F3000 Z1_ lines.
 
 Close the extra Cura windows.
 
@@ -42,3 +42,15 @@ You may have to run this calibration a second or third time to "dial in" the cor
 ### Temperature menu:
 
 The default temperature screen has both hot-end and build plate selected. You can select / deselect either item by tapping the appropriate icon. Thus you can deselect the build plate and only heat up the hot-end (or the other way around - build plate and not the hot-end).
+
+### Multiple printer profiles for ORCA slicer
+
+The V400:
+
+In the Settings -> Calibration menu -> Bed mesh calibration, add a new profile for an intended bed temperature (like *80C* for PetG). Save it. Klipper will reload. Go to the Temperature Setting, deselect the extruder -  only the bed should be selected. Tap PetG button to heat the bed to 80C. Wait until the bed has stablized its temperature. Go to the bed mesh calibration and select the new 80C profile. Do the bed mesh calibration & don't forget to connect & attach the sensor. Save the calibration when it is finished.
+
+Orca:
+
+Edit the printer profile. Add or adjust the MACRO **BED_MESH_PROFILE LOAD=80C** between the _G28_ and _G1 F3000 Z1_ lines. Save the printer profile by adding _-80C_ to the file name. Example: **FLsun V400** would become **FLsun V400-80C**.
+
+Whenever you print with PetG filament, select that printer profile to match the PetG filament profile. 
