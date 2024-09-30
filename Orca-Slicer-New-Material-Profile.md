@@ -23,3 +23,13 @@ With the Flow Rate calibration finished, the best printing temperature is next.
 Again, File -> New Project. Answer **No** or **Discard** to pop-up windows. Choose the new material profile. Choose an appropriate Process profile. Edit the material Profile and select the tab Settings Overrides. Click and select these: "_Length, Retraction Speed, Wipe while retracting, Wipe distance_". Length will depend on the material. I suggest for PLA & PetG, Try 1.2 mm, For TPU, try 1 mm. Retraction speed is important. TPU does not like sudden changes whereas PLA and PetG are okay. For regular TPU, try 10 mm/s. For High Speed TPU, try 20 mm/s. For others, try 30 mm/s. Set the Wipe distance to 80% of the retraction distance.
 
 Next, **Calibration** menu -> **Temperature**. Select the type of filament. Then set the temperatures (Start temp & End temp). The **Start temp** should be the highest temperature of the filament temperature range (from the manufacturer). The **End temp** should be the lowest temperature of the filament temperature range. Click **OK** , slice the model and print it.
+
+Inspect the finished model. You are looking for the least amount of sag from the bridging area along with the least stringing in the spike area. Edit the material profile and adjust the **First layer** temperature and **Other layers** temperature. Save the profile.
+
+With the flow rate set and the printing temperature set, retraction adjustment is next.
+
+Again, File -> New Project. Answer **No** or **Discard** to pop-up windows. Choose the new material profile. Resave the profile and add 'copy' to the title. In the **Settings Overrides**, uncheck all the boxes and save the copy of the profile. Choose the same Process profile used for the temperature calibration. Select **Calibration** menu -> **Retraction test**. Use 0 mm, 3 mm & 0.2 mm for Start retraction length, End retraction length & step - respectively. Slice the model and print it.
+
+Once the printing is finished, inspect the model. You are looking for the part where the stringing is the least, if not gone. The number of ticks between the base and the target time 0.2 mm will give you the retraction length. Example: 6 ticks * 0.2 mm = 1.2 mm. **Edit the material profile, not the copy of the profile**. Adjust the retraction length in the **Settings Overrides** menu and save the profile.
+
+Now you are ready to print those desired models.
