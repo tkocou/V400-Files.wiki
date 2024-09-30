@@ -53,4 +53,4 @@ Orca:
 
 Edit the printer profile. Add or adjust the MACRO **BED_MESH_PROFILE LOAD=80C** between the _G28_ and _G1 F3000 Z1_ lines. Save the printer profile by adding _-80C_ to the file name. Example: **FLsun V400** would become **FLsun V400-80C**.
 
-Whenever you print with PetG filament, select that printer profile to match the PetG filament profile. 
+Whenever you print with PetG filament, select that printer profile to match the PetG filament profile. Feel free to create printer profiles with bed temperature profiles for PLA and TPU (and any other type of filament)
