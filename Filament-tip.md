@@ -8,4 +8,8 @@ In the future when you have used part of the filament and want to know how much 
 
 Tip 2:
 
-If the relative humidity in the printing room is above 30%, consider adding a filament dryer to the V400 filament feed.
+If the relative humidity in the printing room is above 30%, consider adding a filament dryer to the V400 filament feed. 
+
+[Dryer to V400](https://github.com/tkocou/V400-Files/blob/main/Wiki%20Images/dryer_to_V400.jpg)
+
+[Dryer Feed to V400 Top](https://github.com/tkocou/V400-Files/blob/main/Wiki%20Images/V400-filament_feed.jpg)
