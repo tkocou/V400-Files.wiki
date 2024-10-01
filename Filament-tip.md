@@ -13,3 +13,5 @@ If the relative humidity in the printing room is above 30%, consider adding a fi
 [Dryer to V400](https://github.com/tkocou/V400-Files/blob/main/Wiki%20Images/dryer_to_V400.jpg)
 
 [Dryer Feed to V400 Top](https://github.com/tkocou/V400-Files/blob/main/Wiki%20Images/V400-filament_feed.jpg)
+
+[Holder For Tubing Inserts](https://github.com/tkocou/V400-Files/blob/main/STL%20models/threaded-tubing-holder.stl)
