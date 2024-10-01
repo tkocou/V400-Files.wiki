@@ -1,4 +1,4 @@
-Setting up a new material profile takes a number of steps to 'dial in' the parameters for a clean print. With a new spool of filament, do this: [Filament Tip](https://github.com/tkocou/V400-Files/wiki/Filament-tip)
+Setting up a new material profile takes a number of steps to 'dial in' the parameters for a clean print. With a new spool of filament, do this: [Filament Tip #1](https://github.com/tkocou/V400-Files/wiki/Filament-tip)
 
 Your V400 printer should have all the basic calibrations completed.
 
