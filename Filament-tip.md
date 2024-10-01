@@ -16,4 +16,4 @@ If the relative humidity in the printing room is above 30%, consider adding a fi
 
 [Holder For Tubing Inserts](https://github.com/tkocou/V400-Files/blob/main/STL%20models/threaded-tubing-holder.stl)
 
-In these images, I used Capricorn tubing [Capricorn Kit](https://www.amazon.com/gp/product/B086YPDHMF) and tubing unions [Tubing Unions](https://www.amazon.com/gp/product/B09NNCBPSH). The tubing inserts come with the kit. The Holder STL model uses the larger diameter inserts. I printed them with PLA.
+In these images, I used Capricorn tubing [Capricorn Kit](https://www.amazon.com/gp/product/B086YPDHMF) and tubing unions [Tubing Unions](https://www.amazon.com/gp/product/B09NNCBPSH). The tubing inserts come with the kit. The Holder STL model uses the larger diameter inserts. I printed the holders (2 each) with PLA.
