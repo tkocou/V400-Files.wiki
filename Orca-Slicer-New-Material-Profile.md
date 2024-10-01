@@ -18,7 +18,7 @@ Once the print job is complete, inspect each piece for smoothness and uniformity
 
 Calculate the new Flow Ratio of the material profile. Again, use this formula:  old_flow_ratio_number * (100 plus piece number) / 100 to get the new flow ratio. _Example: 0.9975 * (100 - 3) /100 -> 0.9975 * (97) /  100 -> 0.9975 * 0.97 = 0.967575_  Edit the material profile, update the flow ratio with the new calculated value and save the profile. Orca will round the flow ratio number to 5 digits total (0.967575 will become 0.9676).
 
-With the Flow Rate calibration finished, the best printing temperature is next.
+With the Flow Rate calibration finished, the best printing temperature calibration is next.
 
 Again, File -> New Project. Answer **No** or **Discard** to pop-up windows. Choose the new material profile. Choose an appropriate Process profile. Edit the material Profile and select the tab Settings Overrides. Click and select these: "_Length, Retraction Speed, Wipe while retracting, Wipe distance_". Length will depend on the material. I suggest for PLA & PetG, Try 1.2 mm, For TPU, try 1 mm. Retraction speed is important. TPU does not like sudden changes whereas PLA and PetG are okay. For regular TPU, try 10 mm/s. For High Speed TPU, try 20 mm/s. For others, try 30 mm/s. Set the Wipe distance to 80% of the retraction distance.
 
