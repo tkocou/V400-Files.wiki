@@ -34,4 +34,16 @@ Again, File -> New Project. Answer **No** or **Discard** to pop-up windows. Choo
 
 Once the printing is finished, inspect the model. You are looking for the part where the stringing is the least, if not gone. The number of ticks between the base and the target multiplied by 0.2 mm will give you the retraction length. Example: 6 ticks * 0.2 mm = 1.2 mm. **Edit the material profile, not the copy of the profile**. Adjust the Retraction **Length** in the **Settings Overrides** menu. Check mark the **Retraction Speed** and set it to the speed used in the copy profile. Save the profile.
 
+=-> Optional calibration, filament density 
+
+The formula for density is:  density (in grams per cubic millimeter) = Weight (in grams) / the volume (in millimeters cubed)
+
+Open a new project and flush out the old one. Select the new material profile. Select a basic Process. Edit the Process. **Quality** tab:  **Layer height** to 0.2 mm; **Line width** to the nozzle size (typically 0.4 mm); **Wall and surfaces** -> **Walls printing order** to **Outer/Inner**; **Strength** tab: **Infill** -> **Sparse infill density** to 100%; *No Support*
+
+Import the **20mm_cube.stl** file. Slice and print the model. For the next step, use a digital micrometer and a scale capable of measuring grams.
+
+Weigh the printed cube in grams and write it down. Using the digital micrometer, measure each side of the cube. Multiple the three values to obtain the volume in mm cubed. Divide the weight by the volume and write down the density number. Edit the material profile and adjust the density to your calculated value. Save the profile.
+
+
+
 Now you are ready to print those desired models. And repeat this procedure for each new filament!
