@@ -4,7 +4,7 @@ Your V400 printer should have all the basic calibrations completed.
 
 In Orca slicer:
 
-Find a material profile similar to the type of filament you have. Edit the profile & adjust the min - max printing temperatures to match your new filament. Calculate the mid-point of that temperature range and adjust the **First layer** temperature and **Other layers** temperature. Write down the **Flow Ratio** setting. Save the profile.
+Find a material profile similar to the type of filament you have. Edit the profile & adjust the min - max printing temperatures to match your new filament. Calculate the mid-point of that temperature range and adjust the **First layer** temperature and **Other layers** temperature. Write down the **Flow Ratio** setting. Tab over to the **Settings Override** tab and make sure all the options are unchecked. Save the profile.
 
 =-> The first calibration will be the flow rate
 
@@ -30,7 +30,7 @@ Inspect the finished model. You are looking for the least amount of sag from the
 
 =-> With the flow rate set and the printing temperature set, retraction adjustment is next.
 
-Again, File -> New Project. Answer **No** or **Discard** to pop-up windows. Choose the new material profile. Re-save the profile and add 'copy' to the title. In the **Settings Overrides**, uncheck all the boxes and save the copy of the profile. Choose the same Process profile used for the temperature calibration. Select **Calibration** menu -> **Retraction test**. Use 0 mm, 3 mm & 0.2 mm for **Start retraction length, End retraction length & step** - respectively. Slice the model and print it.
+Again, File -> New Project. Answer **No** or **Discard** to pop-up windows. Choose the new material profile. Re-save the profile and add 'copy' to the title. Choose the same Process profile used for the temperature calibration. Select **Calibration** menu -> **Retraction test**. Use 0 mm, 3 mm & 0.2 mm for **Start retraction length, End retraction length & step** - respectively. Slice the model and print it.
 
 Once the printing is finished, inspect the model. You are looking for the part where the stringing is the least, if not gone. The number of ticks between the base and the target multiplied by 0.2 mm will give you the retraction length. Example: 6 ticks * 0.2 mm = 1.2 mm. **Edit the material profile, not the copy of the profile**. Adjust the retraction length in the **Settings Overrides** menu and save the profile.
 
