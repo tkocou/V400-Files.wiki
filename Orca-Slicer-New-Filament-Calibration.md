@@ -2,7 +2,7 @@ Setting up a new material profile takes a number of steps to 'dial in' the param
 
 Your V400 printer should have all the basic calibrations completed.
 
-In Orca slicer, consult the Calibration -> Tutorial for images and further details.
+In Orca slicer, consult the **Calibration** menu -> **Tutorial** for images and further details.
 
 Find a material profile similar to the type of filament you have. Edit the profile & adjust the min - max printing temperatures to match your new filament. Calculate the mid-point of that temperature range and adjust the **First layer** temperature and **Other layers** temperature. Write down the **Flow Ratio** setting. Tab over to the **Settings Override** tab and make sure all the options are unchecked. Save the profile.
 
@@ -22,7 +22,7 @@ Calculate the new Flow Ratio of the material profile. Again, use this formula:  
 
 =-> With the Flow Rate calibration finished, the best printing temperature calibration is next.
 
-Again, File -> New Project. Answer **No** or **Discard** to pop-up windows. Choose the new material profile. Choose an appropriate Process profile. Edit the material Profile and select the tab Settings Overrides. Click and select these: "_Length, Retraction Speed, Wipe while retracting, Wipe distance_". Length will depend on the material. I suggest for PLA & PetG, Try 1.2 mm, For TPU, try 1 mm. Retraction speed is important. TPU does not like sudden changes whereas PLA and PetG are okay. For regular TPU, try 10 mm/s. For High Speed TPU, try 20 mm/s. For others, try 30 mm/s. Set the Wipe distance to 80% of the retraction distance.
+Again, File -> New Project. Answer **No** or **Discard** to pop-up windows. Choose the new material profile. Choose an appropriate Process profile. 
 
 Next, **Calibration** menu -> **Temperature**. Select the type of filament. Then set the temperatures (Start temp & End temp). The **Start temp** should be the highest temperature of the filament temperature range (from the manufacturer). The **End temp** should be the lowest temperature of the filament temperature range. Click **OK** , slice the model and print it.
 
@@ -30,8 +30,8 @@ Inspect the finished model. You are looking for the least amount of sag from the
 
 =-> With the flow rate set and the printing temperature set, retraction adjustment is next.
 
-Again, File -> New Project. Answer **No** or **Discard** to pop-up windows. Choose the new material profile. Re-save the profile and add 'copy' to the title. Choose the same Process profile used for the temperature calibration. Select **Calibration** menu -> **Retraction test**. Use 0 mm, 3 mm & 0.2 mm for **Start retraction length, End retraction length & step** - respectively. Slice the model and print it.
+Again, File -> New Project. Answer **No** or **Discard** to pop-up windows. Choose the new material profile. Re-save the profile and add 'copy' to the title. Choose the same Process profile used for the temperature calibration. Edit the copy of the material profile. Tab to **Settings Overides** tab, check mark the **Retraction Speed** and set it according to the type of filament. Suggested speeds: 10 mm/s for TPU, 20 mm/s for high speed TPU, 30 mm/s for other materials like PLA or PetG. Save the profile. Next, select **Calibration** menu -> **Retraction test**. Use 0 mm, 3 mm & 0.2 mm for **Start retraction length, End retraction length & step** - respectively. Slice the model and print it.
 
-Once the printing is finished, inspect the model. You are looking for the part where the stringing is the least, if not gone. The number of ticks between the base and the target multiplied by 0.2 mm will give you the retraction length. Example: 6 ticks * 0.2 mm = 1.2 mm. **Edit the material profile, not the copy of the profile**. Adjust the Retraction **Length** in the **Settings Overrides** menu. Check mark the **Retraction Speed** and set it according to the type of filament. Suggested speeds: 10 mm/s for TPU, 20 mm/s for high speed TPU, 30 mm/s for other materials like PLA or PetG. Save the profile.
+Once the printing is finished, inspect the model. You are looking for the part where the stringing is the least, if not gone. The number of ticks between the base and the target multiplied by 0.2 mm will give you the retraction length. Example: 6 ticks * 0.2 mm = 1.2 mm. **Edit the material profile, not the copy of the profile**. Adjust the Retraction **Length** in the **Settings Overrides** menu. Check mark the **Retraction Speed** and set it to the speed used in the copy profile. Save the profile.
 
 Now you are ready to print those desired models. And repeat this procedure for each new filament!
