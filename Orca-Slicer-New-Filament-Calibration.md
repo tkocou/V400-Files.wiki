@@ -40,6 +40,6 @@ Check the density of the material profile against the listing in this article: [
 
 =-> Recommended calibration - max volumetric speed
 
-This calibration is highly recoomended so you can get the highest print speed without sacrificing the quality. Follow the Orca tutorial **Calibration** -> **Tutorial** -> **Max Volumetric speed** in the tutorial menu.
+This calibration is highly recoomended so you can get the highest print speed without sacrificing the quality. Follow the Orca tutorial: **Calibration** -> **Tutorial** -> **Max Volumetric speed** in the tutorial menu.
 
 Now you are ready to print those desired models. And repeat this procedure for each new filament!
