@@ -6,6 +6,8 @@ In Orca slicer:
 
 Find a material profile similar to the type of filament you have. Edit the profile & adjust the min - max printing temperatures to match your new filament. Calculate the mid-point of that temperature range and adjust the **First layer** temperature and **Other layers** temperature. Write down the **Flow Ratio** setting. Save the profile.
 
+=-> The first calibration will be the flow rate
+
 With the profile set so far, next part of the tweaking will involve some printing to determine the flow rate. The flow rate setting is important as other settings depend on this setting being correct. File -> New Project. Answer **No** or **Discard** to pop-up windows. Now select the new material profile. Select Prepare tab. Then **Calibration** menu -> **Flow rate** -> **Pass 1**. A model of 9 pieces will appear. These pieces represent +20 to -20 factors. The Process (global) may have some changes. Do not correct these changes. Slice the model and print it.
 
 Once the print job is complete, inspect each piece for smoothness and uniformity. The surface of pieces with too much extruded plastic will be rough. The surface of pieces with under-extruded plastic will have holes. Find the piece with smoothest surface and no holes. You might find 2 pieces which meet this criteria. If so, use the higher numbered piece and write down that number.
@@ -18,7 +20,7 @@ Once the print job is complete, inspect each piece for smoothness and uniformity
 
 Calculate the new Flow Ratio of the material profile. Again, use this formula:  old_flow_ratio_number * (100 plus piece number) / 100 to get the new flow ratio. _Example: 0.9975 * (100 - 3) /100 -> 0.9975 * (97) /  100 -> 0.9975 * 0.97 = 0.967575_  Edit the material profile, update the flow ratio with the new calculated value and save the profile. Orca will round the flow ratio number to 5 digits total (0.967575 will become 0.9676).
 
-With the Flow Rate calibration finished, the best printing temperature calibration is next.
+=-> With the Flow Rate calibration finished, the best printing temperature calibration is next.
 
 Again, File -> New Project. Answer **No** or **Discard** to pop-up windows. Choose the new material profile. Choose an appropriate Process profile. Edit the material Profile and select the tab Settings Overrides. Click and select these: "_Length, Retraction Speed, Wipe while retracting, Wipe distance_". Length will depend on the material. I suggest for PLA & PetG, Try 1.2 mm, For TPU, try 1 mm. Retraction speed is important. TPU does not like sudden changes whereas PLA and PetG are okay. For regular TPU, try 10 mm/s. For High Speed TPU, try 20 mm/s. For others, try 30 mm/s. Set the Wipe distance to 80% of the retraction distance.
 
@@ -26,7 +28,7 @@ Next, **Calibration** menu -> **Temperature**. Select the type of filament. Then
 
 Inspect the finished model. You are looking for the least amount of sag from the bridging area along with the least stringing in the spike area. Stringing is acceptable since the retraction settings have not been calibrated yet. Edit the material profile and adjust the **First layer** temperature and **Other layers** temperature. Save the profile.
 
-With the flow rate set and the printing temperature set, retraction adjustment is next.
+=-> With the flow rate set and the printing temperature set, retraction adjustment is next.
 
 Again, File -> New Project. Answer **No** or **Discard** to pop-up windows. Choose the new material profile. Re-save the profile and add 'copy' to the title. In the **Settings Overrides**, uncheck all the boxes and save the copy of the profile. Choose the same Process profile used for the temperature calibration. Select **Calibration** menu -> **Retraction test**. Use 0 mm, 3 mm & 0.2 mm for **Start retraction length, End retraction length & step** - respectively. Slice the model and print it.
 
