@@ -38,7 +38,7 @@ Next, click on the tab called "Setting Overrides". Make sure all the boxes are c
 
 Lastly, click on the save icon (just to the right of the name). Give it a new name. Examples: Ender High Speed PLA White or Elegoo green HS PLA or Polymaker black PLA. Doing this naming convention will group the filaments by manufacturer when you select from the filament list when doing a new project.
 
-## Tip 4 _calibrating a filament profile_:
+## Tip 4 _Calibrating a filament profile_:
 
 With the filament loaded, run the calibrations in this order: Flow Rate - Pass 1 and 2; Temperature; Pressure Advance; Retraction Test; and Max Flow Rate (located in the 'More' menu) When saving your filament profile, do not rename the filament profile.
 
