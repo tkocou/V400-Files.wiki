@@ -52,7 +52,7 @@ Change the low and high temperature boxes to match the filament temperature rang
 
 ### Pressure advance
 
-Make sure to select the PA line option. The PA line is a lot easier to determine the correct PA (Pressure Advance) setting. In the filament profile, make sure to check the "Enable presure advance" and enter the value found. Save the profile and create a new project without saving the old one.
+Make sure to select the PA line option. The PA line is a lot easier to determine the correct PA (Pressure Advance) setting. [Pressure advance](https://www.obico.io/blog/pressure-advance-calibration-in-orca-slicer-a-comprehensive-guide/#1-the-line-method) In the filament profile, make sure to check the "Enable presure advance" and enter the value found. Save the profile and create a new project without saving the old one.
 
 ### Retraction test
 
