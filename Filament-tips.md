@@ -37,3 +37,9 @@ Set the "Volumetric Speed limitation" setting: for standard filament, use the de
 Next, click on the tab called "Setting Overrides". Make sure all the boxes are cleared except 'Length' & 'Retraction speed'
 
 Lastly, click on the save icon (just to the right of the name). Give it a new name. Examples: Ender High Speed PLA White or Elegoo green HS PLA or Polymaker black PLA. Doing this naming convention will group the filaments by manufacturer when you select from the filament list when doing a new project.
+
+## Tip 4 _calibrating a filament profile_:
+
+With the filament loaded, run the calibrations in this order: Flow Rate - Pass 1 and 2; Temperature; Pressure Advance; Retraction Test; and Max Flow Rate (located in the 'More' menu)
+
+Flow Rate after printing the calibration pieces - In Pass 1, find the piece which feels the smoothest as well as appears smoothest. If two pieces seem to match that criteria, use the highest value. Example: pieces 0 and -5 seem to be good, use 0 (no change). What the two pieces are telling you is that the correct flow calibration probably lies between 0 and -5.  In pass 2, again find the piece with the smoothest surface. In both passes, any number other than 0, will need to be used in the proper calibration of the filament profile. More details can be found here [Flow Rate Calibration](https://www.obico.io/blog/flow-rate-calibration-orca-slicer-comprehensive-guide/) - scroll down the page until you see the section labeled _How to Calibrate Flow Rate using OrcaSlicer_ and follow the instructions.
