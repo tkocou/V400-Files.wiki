@@ -1,4 +1,4 @@
-Tip 1 _Preparing a filament for deployment_:
+## Tip 1 _Preparing a filament for deployment_:
 
 You will need a digital kitchen weight scale which can measure in grams. (suggestion - [https://www.amazon.com/OXO-Grips-Stainless-Pull-Out-Display/dp/B079D9B82W/](https://www.amazon.com/OXO-Grips-Stainless-Pull-Out-Display/dp/B079D9B82W/))
 
@@ -6,7 +6,7 @@ When you get a fresh roll of filament, **before** you use said filament, weigh i
 
 In the future when you have used part of the filament and want to know how much filament remains on that spool, re-weigh the spool of filament using the _grams_ setting. Subtract the spool weight which you wrote on the spool at the beginning. The remaining weight is the amount of filament left on the spool (in grams)
 
-Tip 2 _Humidity_:
+## Tip 2 _Humidity_:
 
 If the relative humidity in the printing room is above 30%, consider adding a filament dryer to the V400 filament feed. 
 
@@ -18,7 +18,7 @@ If the relative humidity in the printing room is above 30%, consider adding a fi
 
 In these images, I used Capricorn tubing [Capricorn Kit](https://www.amazon.com/gp/product/B086YPDHMF) and tubing unions [Tubing Unions](https://www.amazon.com/gp/product/B09NNCBPSH). The tubing inserts come with the kit. The Holder STL model uses the larger diameter inserts. I printed the holders (2 each) with PLA.
 
-Tip 3 _Setting up a filament profile in Orca Slicer_:
+## Tip 3 _Setting up a filament profile in Orca Slicer_:
 
 Setting up a filament profile in Orca Slicer. The printer calibrations and maintenance must be up-to-date! Load the filament in question into the V400.
 
