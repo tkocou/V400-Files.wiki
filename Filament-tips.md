@@ -28,7 +28,7 @@ Set up the vendor's name and select a color to match the color of the filament.
 
 If necessary, change the 'Recommended nozzle temperature' entries to match the manufacturer's suggested printing temperature range. Example: The system profile list the range as 190-230, however, the filament range is 200-220. You would change the range from 190-230 to 200-220
 
-If necessary, reset the "Flow ratio" to the default value for that type of filament. Make sure to uncheck the "Enable pressure advance" box. The pressure advance value will be calibrated later.
+If necessary, reset the "Flow ratio" to the default value for that type of filament. The "Flow ratio" value will be calibrated later. Make sure to uncheck the "Enable pressure advance" box. The pressure advance value will be calibrated later.
 
 Set the "Print temperature" for both 'first layer' & 'other layers' to the middle of the manufacturer's suggested printing temperature range. Using the above example, you would set both of them to 210.
 
