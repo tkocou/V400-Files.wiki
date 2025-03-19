@@ -40,7 +40,7 @@ Set the "Volumetric Speed limitation" setting: for standard filament, use the de
 
 Next, click on the tab called "Setting Overrides". Make sure all the boxes are cleared except 'Length' & 'Retraction speed'
 
-Lastly, click on the save icon (just to the right of the name). Give it a new name. Examples: Ender High Speed PLA White or Elegoo green HS PLA or Polymaker black PLA. Doing this naming convention will group the filaments by manufacturer when you select from the filament list when doing a new project. If you change the nozzle to a different size, you will need to create a new filament profile as the parameters will be different.
+Lastly, click on the save icon (just to the right of the name). Give it a new name. Examples: Ender High Speed PLA White or Elegoo green HS PLA or Polymaker black PLA. Doing this naming convention will group the filaments by manufacturer when you select from the filament list when doing a new project. If you change the nozzle to a different size, you will need to create a new filament profile as the parameters will be different for the same filament.
 
 ## Tip 4 _Calibrating a filament profile_:
 
