@@ -20,7 +20,7 @@ In these images, I used Capricorn tubing [Capricorn Kit](https://www.amazon.com/
 
 ## Tip 3 _Setting up a filament profile in Orca Slicer_:
 
-Note: The calibrated values for the filament profile are dependent on the nozzle diameter. Example: Settings for a 0.4 mm  will be different for a 0.6 mm nozzle.
+Note: The calibrated values for the filament profile are dependent on the nozzle diameter. Example: Settings for a 0.4 mm nozzle will be different for a 0.6 mm nozzle.
 
 Setting up a filament profile in Orca Slicer. The printer calibrations and maintenance must be up-to-date! Load the filament in question into the V400.
 
