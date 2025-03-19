@@ -28,6 +28,8 @@ Set up the vendor's name and select a color to match the color of the filament.
 
 If necessary, change the 'Recommended nozzle temperature' entries to match the manufacturer's suggested printing temperature range. Example: The system profile list the range as 190-230, however, the filament range is 200-220. You would change the range from 190-230 to 200-220
 
+Make sure to uncheck the "Enable pressure advance" box. The pressure advance value will be calibrated later.
+
 Set the "Print temperature" for both 'first layer' & 'other layers' to the middle of the manufacturer's suggested printing temperature range. Using the above example, you would set both of them to 210.
 
 Set the "Bed temperature" for both 'first layer' & 'other layers' to the bed mesh temperature which you calibrated the V400 to. Example, I had preheated the bed to 60c for the V400 bed mesh calibration. So, I set the "Bed temperature to 60 for both.
